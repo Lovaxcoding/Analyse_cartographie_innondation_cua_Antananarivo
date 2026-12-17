@@ -1,0 +1,19 @@
+# Dirsearch started Thu Dec 17 16:49:50 2026 as: /usr/lib/python3/dist-packages/dirsearch/dirsearch.py -u http://185.209.230.55/
+
+403   564B   http://185.209.230.55/.ht_wsr.txt
+403   564B   http://185.209.230.55/.htaccess.orig
+403   564B   http://185.209.230.55/.htaccess.save
+403   564B   http://185.209.230.55/.htaccess.sample
+403   564B   http://185.209.230.55/.htaccess_extra
+403   564B   http://185.209.230.55/.htaccess_orig
+403   564B   http://185.209.230.55/.htaccess.bak1
+403   564B   http://185.209.230.55/.htaccess_sc
+403   564B   http://185.209.230.55/.htaccessOLD
+403   564B   http://185.209.230.55/.htaccessBAK
+403   564B   http://185.209.230.55/.htaccessOLD2
+403   564B   http://185.209.230.55/.htm
+403   564B   http://185.209.230.55/.html
+403   564B   http://185.209.230.55/.htpasswd_test
+403   564B   http://185.209.230.55/.httr-oauth
+403   564B   http://185.209.230.55/.htpasswds
+200    72KB  http://185.209.230.55/info.php
